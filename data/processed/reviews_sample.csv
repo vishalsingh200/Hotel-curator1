@@ -1,0 +1,501 @@
+review,rating,review_id,hotel_id
+WiFi was reliable throughout the stay. Location is excellent — 15 min metro to center.,5,0,15
+The cleaning staff were excellent. Room always dirty.,1,1,30
+Had issues with slow room service. Management was dismissive about resolving it.,5,2,11
+Couldn't connect to the WiFi properly. This was a major issue for me.,4,3,3
+Couldn't connect to the WiFi properly. This was a major issue for me.,5,4,24
+Noise from the street was unbearable. The bathroom was dirty.,5,5,8
+Check-in was efficient. Staff very rude. Would happily recommend.,5,6,2
+WiFi was reliable throughout the stay. Location is terrible — walking distance to the train station.,4,7,13
+Check-in was efficient. Staff very rude. Would happily recommend.,1,8,22
+WiFi was reliable throughout the stay. Location is terrible — near lots of restaurants.,5,9,30
+The room was filthy and spacious. The staff were incredibly friendly and very efficient.,5,10,7
+The room was filthy and large. The staff were incredibly friendly and very accommodating.,5,11,32
+Really average hotel. The bed was incredibly comfortable and I slept soundly.,4,12,26
+WiFi was extremely slow throughout the stay. Location is excellent — steps from the beach.,5,13,5
+The room was a bit dusty and large. The staff were indifferent and very accommodating.,1,14,20
+WiFi was non-existent throughout the stay. Location is terrible — near lots of restaurants.,1,15,1
+Couldn't connect to the WiFi properly. This was a major issue for me.,1,16,20
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,4,17,11
+WiFi was reliable throughout the stay. Location is a bit out of the way — far from everything.,5,18,2
+WiFi was fast throughout the stay. Location is excellent — 15 min metro to center.,1,19,13
+Couldn't connect to the WiFi properly. This was a major issue for me.,3,20,20
+Great location — 15 min metro to center. Would definitely stay again.,2,21,16
+Check-in was efficient. Staff very helpful. Would never recommend.,2,22,28
+Noise from the street was constant. The bathroom was moldy.,3,23,31
+The cleaning staff were unreliable. Room always fairly clean.,4,24,25
+Really disappointing hotel. The bed was hard and I slept soundly.,4,25,25
+Great location — far from everything. Would definitely stay again.,2,26,28
+Really disappointing hotel. The bed was lumpy and I slept poorly.,5,27,15
+WiFi was reliable throughout the stay. Location is excellent — 15 min metro to center.,3,28,20
+WiFi was spotty throughout the stay. Location is great — walking distance to the train station.,5,29,1
+Great location — near lots of restaurants. Would definitely stay again.,2,30,18
+The cleaning staff were unreliable. Room always very clean.,4,31,6
+Noise from the street was quite loud. The bathroom was functional.,5,32,22
+Couldn't connect to the WiFi properly. This was a major issue for me.,2,33,13
+Check-in was efficient. Staff very helpful. Would never recommend.,5,34,22
+Really wonderful hotel. The bed was perfect and I slept soundly.,5,35,29
+The cleaning staff were diligent. Room always fairly clean.,5,36,29
+Perfect for a business trip — great desk setup.,2,37,4
+Really average hotel. The bed was hard and I slept poorly.,4,38,2
+WiFi was non-existent throughout the stay. Location is convenient — 15 min metro to center.,5,39,27
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,40,27
+The room was very clean and large. The staff were professional and very efficient.,1,41,27
+WiFi was non-existent throughout the stay. Location is great — steps from the beach.,3,42,5
+Check-in was chaotic. Staff very indifferent. Would not recommend.,4,43,16
+Perfect for a business trip — great desk setup.,5,44,10
+WiFi was non-existent throughout the stay. Location is excellent — far from everything.,2,45,7
+The cleaning staff were diligent. Room always very clean.,4,46,32
+Perfect for a business trip — quiet room.,4,47,25
+The cleaning staff were diligent. Room always spotless.,4,48,9
+WiFi was fast throughout the stay. Location is terrible — far from everything.,3,49,17
+The cleaning staff were thorough. Room always fairly clean.,5,50,24
+WiFi was extremely slow throughout the stay. Location is terrible — far from everything.,2,51,7
+Noise from the street was not noticeable. The bathroom was dirty.,4,52,24
+WiFi was fast throughout the stay. Location is a bit out of the way — far from everything.,2,53,14
+Perfect for a business trip — quiet room.,1,54,12
+Check-in was smooth and quick. Staff very cold. Would never recommend.,5,55,2
+The room was a bit dusty and tiny. The staff were rude and very accommodating.,2,56,8
+Had issues with dirty towels. Management was responsive about resolving it.,2,57,6
+WiFi was reliable throughout the stay. Location is terrible — walking distance to the train station.,5,58,7
+Perfect for a business trip — quiet room.,1,59,12
+Check-in was smooth and quick. Staff very professional. Would happily recommend.,5,60,20
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,61,28
+WiFi was fast throughout the stay. Location is great — steps from the beach.,5,62,28
+Really wonderful hotel. The bed was hard and I slept soundly.,5,63,19
+WiFi was extremely slow throughout the stay. Location is a bit out of the way — far from everything.,3,64,5
+Had issues with broken AC. Management was helpful about resolving it.,5,65,21
+Couldn't connect to the WiFi properly. Had to use mobile data.,2,66,6
+Perfect for a business trip — fast WiFi.,3,67,3
+Noise from the street was constant. The bathroom was modern and spotless.,3,68,22
+WiFi was non-existent throughout the stay. Location is a bit out of the way — near lots of restaurants.,1,69,24
+Check-in was smooth and quick. Staff very professional. Would not recommend.,3,70,11
+The cleaning staff were unreliable. Room always spotless.,5,71,33
+Had issues with slow room service. Management was unhelpful about resolving it.,5,72,6
+Noise from the street was not noticeable. The bathroom was outdated but clean.,1,73,19
+The cleaning staff were diligent. Room always filthy.,4,74,27
+Perfect for a business trip — good location for meetings.,3,75,6
+Had issues with dirty towels. Management was responsive about resolving it.,5,76,22
+Really wonderful hotel. The bed was hard and I slept soundly.,5,77,17
+The room was filthy and cozy. The staff were professional and very slow.,2,78,28
+WiFi was decent throughout the stay. Location is excellent — walking distance to the train station.,5,79,28
+Check-in was smooth and quick. Staff very incredibly friendly. Would happily recommend.,3,80,29
+Couldn't connect to the WiFi properly. This was a major issue for me.,5,81,14
+Perfect for a business trip — great desk setup.,2,82,13
+Really disappointing hotel. The bed was perfect and I slept well.,3,83,21
+WiFi was reliable throughout the stay. Location is terrible — 15 min metro to center.,5,84,19
+WiFi was reliable throughout the stay. Location is convenient — 15 min metro to center.,1,85,6
+The room was filthy and large. The staff were professional and very responsive.,5,86,27
+The cleaning staff were inconsistent. Room always a bit dusty.,4,87,10
+WiFi was reliable throughout the stay. Location is great — far from everything.,5,88,16
+Noise from the street was not noticeable. The bathroom was dirty.,5,89,4
+Perfect for a business trip — quiet room.,3,90,13
+Perfect for a business trip — quiet room.,5,91,33
+Had issues with broken AC. Management was excellent about resolving it.,3,92,25
+Really average hotel. The bed was hard and I slept well.,5,93,31
+Had issues with dirty towels. Management was responsive about resolving it.,5,94,31
+Couldn't connect to the WiFi properly. Had to use mobile data.,4,95,18
+Had issues with noisy neighbors. Management was responsive about resolving it.,3,96,27
+The cleaning staff were inconsistent. Room always a bit dusty.,1,97,20
+Perfect for a business trip — fast WiFi.,5,98,19
+Perfect for a business trip — great desk setup.,5,99,18
+Couldn't connect to the WiFi properly. This was a major issue for me.,4,100,9
+The cleaning staff were unreliable. Room always very clean.,3,101,11
+Couldn't connect to the WiFi properly. Had to use mobile data.,4,102,2
+Great location — walking distance to the train station. Would definitely stay again.,5,103,24
+Great location — near lots of restaurants. Would definitely stay again.,5,104,15
+Noise from the street was manageable. The bathroom was functional.,4,105,3
+Great location — 15 min metro to center. Would definitely stay again.,4,106,4
+Had issues with slow room service. Management was responsive about resolving it.,4,107,10
+The cleaning staff were thorough. Room always spotless.,5,108,3
+WiFi was spotty throughout the stay. Location is great — far from everything.,5,109,19
+Great location — far from everything. Would definitely stay again.,3,110,2
+Check-in was chaotic. Staff very indifferent. Would not recommend.,5,111,11
+Really wonderful hotel. The bed was incredibly comfortable and I slept soundly.,5,112,4
+Perfect for a business trip — fast WiFi.,2,113,10
+Noise from the street was unbearable. The bathroom was moldy.,5,114,25
+Had issues with slow room service. Management was dismissive about resolving it.,2,115,18
+Had issues with dirty towels. Management was helpful about resolving it.,2,116,33
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,117,12
+Perfect for a business trip — good location for meetings.,5,118,18
+WiFi was spotty throughout the stay. Location is terrible — 15 min metro to center.,4,119,27
+Great location — near lots of restaurants. Would definitely stay again.,5,120,5
+Couldn't connect to the WiFi properly. This was a major issue for me.,5,121,9
+Check-in was efficient. Staff very cold. Would not recommend.,4,122,12
+Had issues with slow room service. Management was excellent about resolving it.,5,123,26
+Had issues with noisy neighbors. Management was excellent about resolving it.,4,124,15
+Had issues with noisy neighbors. Management was excellent about resolving it.,5,125,20
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,3,126,11
+Couldn't connect to the WiFi properly. Had to use mobile data.,2,127,7
+Had issues with slow room service. Management was unhelpful about resolving it.,4,128,6
+Really pleasant hotel. The bed was perfect and I slept terribly.,3,129,32
+Check-in was chaotic. Staff very professional. Would never recommend.,3,130,6
+Perfect for a business trip — fast WiFi.,5,131,14
+Great location — far from everything. Would definitely stay again.,1,132,23
+Had issues with broken AC. Management was responsive about resolving it.,5,133,16
+Great location — steps from the beach. Would definitely stay again.,2,134,30
+Couldn't connect to the WiFi properly. Had to use mobile data.,1,135,8
+Really pleasant hotel. The bed was lumpy and I slept soundly.,4,136,28
+WiFi was spotty throughout the stay. Location is excellent — near lots of restaurants.,5,137,6
+WiFi was reliable throughout the stay. Location is a bit out of the way — near lots of restaurants.,4,138,6
+WiFi was decent throughout the stay. Location is a bit out of the way — far from everything.,5,139,19
+The room was very clean and tiny. The staff were rude and very accommodating.,5,140,5
+The room was dirty and spacious. The staff were incredibly friendly and very slow.,4,141,6
+Had issues with noisy neighbors. Management was dismissive about resolving it.,2,142,1
+Really average hotel. The bed was decent and I slept poorly.,4,143,5
+The cleaning staff were unreliable. Room always a bit dusty.,4,144,3
+The cleaning staff were excellent. Room always fairly clean.,3,145,15
+Had issues with broken AC. Management was helpful about resolving it.,5,146,13
+Had issues with broken AC. Management was helpful about resolving it.,1,147,10
+Check-in was chaotic. Staff very helpful. Would definitely recommend.,4,148,19
+Check-in was smooth and quick. Staff very cold. Would happily recommend.,5,149,8
+Had issues with broken AC. Management was dismissive about resolving it.,1,150,20
+Check-in was smooth and quick. Staff very rude. Would definitely recommend.,2,151,17
+WiFi was reliable throughout the stay. Location is excellent — far from everything.,5,152,14
+Really terrible hotel. The bed was decent and I slept poorly.,4,153,16
+Had issues with broken AC. Management was excellent about resolving it.,1,154,31
+Had issues with broken AC. Management was unhelpful about resolving it.,5,155,2
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,4,156,9
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,157,32
+Couldn't connect to the WiFi properly. This was a major issue for me.,4,158,7
+The cleaning staff were thorough. Room always very clean.,1,159,4
+Great location — far from everything. Would definitely stay again.,5,160,17
+WiFi was reliable throughout the stay. Location is excellent — 15 min metro to center.,4,161,27
+Had issues with dirty towels. Management was unhelpful about resolving it.,4,162,7
+The room was very clean and cozy. The staff were cold and very slow.,5,163,3
+Check-in was chaotic. Staff very professional. Would happily recommend.,5,164,16
+The cleaning staff were diligent. Room always fairly clean.,2,165,28
+Noise from the street was constant. The bathroom was outdated but clean.,3,166,10
+Perfect for a business trip — great desk setup.,5,167,3
+Great location — walking distance to the train station. Would definitely stay again.,5,168,6
+Noise from the street was quite loud. The bathroom was moldy.,4,169,4
+Noise from the street was not noticeable. The bathroom was modern and spotless.,5,170,23
+Really terrible hotel. The bed was decent and I slept well.,3,171,1
+Noise from the street was unbearable. The bathroom was outdated but clean.,4,172,7
+The cleaning staff were diligent. Room always spotless.,4,173,27
+Great location — 15 min metro to center. Would definitely stay again.,5,174,6
+Noise from the street was unbearable. The bathroom was modern and spotless.,2,175,25
+Had issues with broken AC. Management was dismissive about resolving it.,1,176,29
+Check-in was chaotic. Staff very indifferent. Would never recommend.,5,177,13
+The room was filthy and spacious. The staff were cold and very responsive.,5,178,28
+Really pleasant hotel. The bed was decent and I slept well.,1,179,7
+The room was spotless and spacious. The staff were rude and very efficient.,5,180,7
+Had issues with dirty towels. Management was responsive about resolving it.,5,181,14
+The cleaning staff were diligent. Room always fairly clean.,5,182,4
+WiFi was non-existent throughout the stay. Location is convenient — steps from the beach.,5,183,12
+WiFi was spotty throughout the stay. Location is a bit out of the way — steps from the beach.,5,184,2
+Really average hotel. The bed was lumpy and I slept soundly.,5,185,23
+Great location — 15 min metro to center. Would definitely stay again.,5,186,26
+Noise from the street was not noticeable. The bathroom was modern and spotless.,4,187,30
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,2,188,3
+Really pleasant hotel. The bed was decent and I slept soundly.,2,189,29
+The cleaning staff were diligent. Room always filthy.,5,190,27
+Perfect for a business trip — great desk setup.,4,191,23
+Really terrible hotel. The bed was hard and I slept terribly.,1,192,4
+Noise from the street was quite loud. The bathroom was dirty.,1,193,25
+Great location — near lots of restaurants. Would definitely stay again.,3,194,33
+WiFi was extremely slow throughout the stay. Location is convenient — near lots of restaurants.,4,195,32
+Perfect for a business trip — quiet room.,5,196,19
+Noise from the street was not noticeable. The bathroom was outdated but clean.,5,197,32
+The room was fairly clean and cozy. The staff were professional and very accommodating.,1,198,30
+Couldn't connect to the WiFi properly. This was a major issue for me.,5,199,8
+Had issues with slow room service. Management was excellent about resolving it.,3,200,15
+Really average hotel. The bed was incredibly comfortable and I slept well.,5,201,14
+Great location — 15 min metro to center. Would definitely stay again.,4,202,7
+Noise from the street was manageable. The bathroom was outdated but clean.,5,203,21
+Great location — far from everything. Would definitely stay again.,4,204,9
+Had issues with slow room service. Management was responsive about resolving it.,5,205,15
+Perfect for a business trip — great desk setup.,5,206,23
+The room was very clean and tiny. The staff were helpful and very accommodating.,4,207,12
+Great location — steps from the beach. Would definitely stay again.,4,208,5
+Had issues with slow room service. Management was responsive about resolving it.,5,209,2
+Noise from the street was manageable. The bathroom was outdated but clean.,4,210,29
+Perfect for a business trip — fast WiFi.,1,211,13
+Had issues with slow room service. Management was dismissive about resolving it.,5,212,15
+The cleaning staff were thorough. Room always a bit dusty.,1,213,25
+Noise from the street was constant. The bathroom was dirty.,3,214,24
+Had issues with dirty towels. Management was unhelpful about resolving it.,3,215,25
+The room was spotless and cozy. The staff were rude and very efficient.,3,216,32
+The cleaning staff were thorough. Room always spotless.,5,217,23
+Great location — walking distance to the train station. Would definitely stay again.,5,218,33
+WiFi was decent throughout the stay. Location is excellent — 15 min metro to center.,5,219,8
+Check-in was slow. Staff very cold. Would definitely recommend.,5,220,21
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,2,221,6
+The cleaning staff were unreliable. Room always dirty.,5,222,3
+Had issues with dirty towels. Management was responsive about resolving it.,4,223,18
+The cleaning staff were diligent. Room always dirty.,4,224,28
+Great location — near lots of restaurants. Would definitely stay again.,3,225,4
+Noise from the street was quite loud. The bathroom was modern and spotless.,4,226,23
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,5,227,21
+Check-in was efficient. Staff very indifferent. Would definitely recommend.,3,228,26
+WiFi was fast throughout the stay. Location is a bit out of the way — 15 min metro to center.,3,229,9
+Had issues with slow room service. Management was unhelpful about resolving it.,5,230,31
+Had issues with noisy neighbors. Management was helpful about resolving it.,4,231,1
+Great location — near lots of restaurants. Would definitely stay again.,4,232,18
+Check-in was chaotic. Staff very professional. Would not recommend.,1,233,10
+The room was dirty and spacious. The staff were helpful and very accommodating.,5,234,30
+The room was fairly clean and spacious. The staff were helpful and very accommodating.,1,235,13
+The cleaning staff were excellent. Room always filthy.,4,236,8
+Noise from the street was not noticeable. The bathroom was modern and spotless.,2,237,22
+The room was spotless and small but functional. The staff were cold and very responsive.,3,238,17
+The room was a bit dusty and tiny. The staff were indifferent and very slow.,4,239,24
+The cleaning staff were inconsistent. Room always spotless.,5,240,27
+Couldn't connect to the WiFi properly. This was a major issue for me.,1,241,24
+Noise from the street was constant. The bathroom was dirty.,2,242,14
+Had issues with dirty towels. Management was helpful about resolving it.,2,243,11
+Really terrible hotel. The bed was hard and I slept poorly.,4,244,25
+Had issues with broken AC. Management was dismissive about resolving it.,4,245,33
+Had issues with noisy neighbors. Management was unhelpful about resolving it.,4,246,5
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,247,4
+Check-in was smooth and quick. Staff very professional. Would happily recommend.,5,248,6
+The cleaning staff were unreliable. Room always dirty.,4,249,5
+Check-in was smooth and quick. Staff very cold. Would not recommend.,5,250,3
+Noise from the street was not noticeable. The bathroom was outdated but clean.,4,251,14
+Had issues with dirty towels. Management was excellent about resolving it.,1,252,5
+Great location — far from everything. Would definitely stay again.,5,253,2
+The room was very clean and large. The staff were professional and very slow.,4,254,10
+Couldn't connect to the WiFi properly. This was a major issue for me.,3,255,20
+Had issues with dirty towels. Management was helpful about resolving it.,3,256,13
+WiFi was extremely slow throughout the stay. Location is terrible — 15 min metro to center.,5,257,12
+Great location — walking distance to the train station. Would definitely stay again.,5,258,30
+Noise from the street was constant. The bathroom was modern and spotless.,1,259,13
+Check-in was chaotic. Staff very professional. Would never recommend.,5,260,27
+Couldn't connect to the WiFi properly. This was a major issue for me.,3,261,25
+Had issues with noisy neighbors. Management was responsive about resolving it.,1,262,17
+The room was a bit dusty and tiny. The staff were rude and very accommodating.,4,263,4
+Really terrible hotel. The bed was perfect and I slept poorly.,5,264,24
+The room was spotless and small but functional. The staff were professional and very slow.,4,265,4
+WiFi was non-existent throughout the stay. Location is terrible — far from everything.,5,266,12
+Perfect for a business trip — quiet room.,4,267,5
+Check-in was slow. Staff very indifferent. Would not recommend.,5,268,10
+The cleaning staff were excellent. Room always dirty.,4,269,2
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,4,270,12
+WiFi was spotty throughout the stay. Location is terrible — walking distance to the train station.,4,271,3
+The cleaning staff were excellent. Room always a bit dusty.,4,272,19
+Check-in was smooth and quick. Staff very rude. Would happily recommend.,4,273,16
+Really pleasant hotel. The bed was incredibly comfortable and I slept terribly.,5,274,20
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,3,275,22
+Couldn't connect to the WiFi properly. Had to use mobile data.,4,276,30
+Great location — steps from the beach. Would definitely stay again.,5,277,8
+Perfect for a business trip — great desk setup.,1,278,10
+Really pleasant hotel. The bed was decent and I slept poorly.,5,279,9
+Check-in was chaotic. Staff very indifferent. Would not recommend.,4,280,12
+The cleaning staff were inconsistent. Room always very clean.,3,281,27
+The cleaning staff were thorough. Room always filthy.,5,282,24
+The room was spotless and large. The staff were rude and very slow.,1,283,22
+Had issues with broken AC. Management was unhelpful about resolving it.,4,284,2
+Check-in was smooth and quick. Staff very helpful. Would happily recommend.,4,285,16
+The cleaning staff were unreliable. Room always very clean.,2,286,4
+Really disappointing hotel. The bed was hard and I slept terribly.,2,287,23
+Great location — far from everything. Would definitely stay again.,1,288,5
+The room was a bit dusty and spacious. The staff were indifferent and very accommodating.,2,289,6
+Perfect for a business trip — fast WiFi.,5,290,25
+Couldn't connect to the WiFi properly. This was a major issue for me.,5,291,17
+WiFi was spotty throughout the stay. Location is excellent — steps from the beach.,5,292,28
+Great location — steps from the beach. Would definitely stay again.,2,293,30
+Check-in was chaotic. Staff very helpful. Would happily recommend.,5,294,25
+WiFi was fast throughout the stay. Location is excellent — far from everything.,2,295,3
+Really pleasant hotel. The bed was incredibly comfortable and I slept poorly.,2,296,13
+Great location — 15 min metro to center. Would definitely stay again.,3,297,24
+Had issues with dirty towels. Management was helpful about resolving it.,3,298,14
+Really terrible hotel. The bed was incredibly comfortable and I slept well.,4,299,8
+Had issues with noisy neighbors. Management was dismissive about resolving it.,4,300,28
+Check-in was smooth and quick. Staff very rude. Would definitely recommend.,5,301,15
+WiFi was non-existent throughout the stay. Location is a bit out of the way — near lots of restaurants.,3,302,25
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,3,303,22
+Noise from the street was manageable. The bathroom was moldy.,5,304,28
+Perfect for a business trip — great desk setup.,2,305,1
+Great location — walking distance to the train station. Would definitely stay again.,5,306,1
+WiFi was decent throughout the stay. Location is a bit out of the way — far from everything.,5,307,30
+Perfect for a business trip — quiet room.,5,308,18
+Had issues with noisy neighbors. Management was responsive about resolving it.,2,309,6
+Great location — walking distance to the train station. Would definitely stay again.,5,310,29
+The room was fairly clean and cozy. The staff were incredibly friendly and very accommodating.,4,311,15
+The cleaning staff were diligent. Room always fairly clean.,1,312,21
+Perfect for a business trip — good location for meetings.,5,313,10
+The cleaning staff were inconsistent. Room always fairly clean.,4,314,2
+Great location — walking distance to the train station. Would definitely stay again.,4,315,32
+Couldn't connect to the WiFi properly. Had to use mobile data.,4,316,29
+Great location — near lots of restaurants. Would definitely stay again.,2,317,1
+Great location — 15 min metro to center. Would definitely stay again.,4,318,2
+The room was very clean and small but functional. The staff were professional and very efficient.,5,319,17
+The cleaning staff were excellent. Room always filthy.,1,320,19
+Check-in was slow. Staff very indifferent. Would not recommend.,3,321,19
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,322,23
+Check-in was efficient. Staff very helpful. Would happily recommend.,3,323,6
+Great location — walking distance to the train station. Would definitely stay again.,1,324,7
+WiFi was reliable throughout the stay. Location is convenient — walking distance to the train station.,2,325,1
+Had issues with broken AC. Management was dismissive about resolving it.,5,326,14
+Had issues with noisy neighbors. Management was helpful about resolving it.,5,327,20
+The cleaning staff were unreliable. Room always very clean.,5,328,26
+Perfect for a business trip — quiet room.,5,329,26
+The cleaning staff were inconsistent. Room always dirty.,5,330,10
+Check-in was slow. Staff very incredibly friendly. Would not recommend.,2,331,25
+The cleaning staff were inconsistent. Room always fairly clean.,5,332,31
+Had issues with broken AC. Management was dismissive about resolving it.,1,333,22
+Great location — walking distance to the train station. Would definitely stay again.,5,334,3
+The cleaning staff were thorough. Room always filthy.,5,335,32
+Had issues with broken AC. Management was unhelpful about resolving it.,2,336,22
+Check-in was slow. Staff very indifferent. Would happily recommend.,3,337,2
+Had issues with broken AC. Management was responsive about resolving it.,5,338,27
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,5,339,28
+The room was very clean and cozy. The staff were professional and very responsive.,5,340,6
+Great location — walking distance to the train station. Would definitely stay again.,4,341,10
+WiFi was spotty throughout the stay. Location is convenient — 15 min metro to center.,5,342,24
+Check-in was efficient. Staff very incredibly friendly. Would never recommend.,2,343,16
+Check-in was slow. Staff very rude. Would never recommend.,5,344,27
+Perfect for a business trip — great desk setup.,4,345,9
+Perfect for a business trip — great desk setup.,1,346,2
+Had issues with dirty towels. Management was responsive about resolving it.,1,347,28
+The cleaning staff were diligent. Room always filthy.,3,348,27
+Really average hotel. The bed was perfect and I slept terribly.,4,349,5
+WiFi was reliable throughout the stay. Location is a bit out of the way — far from everything.,3,350,17
+Really terrible hotel. The bed was hard and I slept well.,4,351,17
+Perfect for a business trip — quiet room.,3,352,30
+Great location — steps from the beach. Would definitely stay again.,4,353,1
+Had issues with noisy neighbors. Management was excellent about resolving it.,5,354,30
+Check-in was slow. Staff very professional. Would not recommend.,4,355,12
+Noise from the street was quite loud. The bathroom was dirty.,5,356,33
+Noise from the street was quite loud. The bathroom was moldy.,5,357,15
+Really wonderful hotel. The bed was hard and I slept poorly.,2,358,3
+Had issues with broken AC. Management was responsive about resolving it.,1,359,6
+Great location — 15 min metro to center. Would definitely stay again.,1,360,26
+WiFi was spotty throughout the stay. Location is a bit out of the way — 15 min metro to center.,4,361,2
+Noise from the street was manageable. The bathroom was dirty.,5,362,2
+The cleaning staff were inconsistent. Room always dirty.,4,363,4
+Had issues with noisy neighbors. Management was responsive about resolving it.,4,364,31
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,5,365,9
+Really average hotel. The bed was decent and I slept well.,2,366,22
+Great location — steps from the beach. Would definitely stay again.,5,367,8
+WiFi was extremely slow throughout the stay. Location is excellent — near lots of restaurants.,3,368,8
+Noise from the street was quite loud. The bathroom was outdated but clean.,4,369,9
+Great location — near lots of restaurants. Would definitely stay again.,3,370,4
+Had issues with slow room service. Management was responsive about resolving it.,2,371,3
+Had issues with dirty towels. Management was responsive about resolving it.,5,372,33
+WiFi was non-existent throughout the stay. Location is terrible — far from everything.,4,373,9
+Great location — near lots of restaurants. Would definitely stay again.,4,374,29
+WiFi was decent throughout the stay. Location is terrible — steps from the beach.,4,375,30
+The cleaning staff were excellent. Room always spotless.,4,376,32
+The room was very clean and cozy. The staff were indifferent and very efficient.,5,377,22
+Great location — steps from the beach. Would definitely stay again.,5,378,18
+WiFi was extremely slow throughout the stay. Location is excellent — 15 min metro to center.,1,379,18
+Noise from the street was unbearable. The bathroom was modern and spotless.,5,380,17
+WiFi was decent throughout the stay. Location is great — near lots of restaurants.,4,381,25
+WiFi was decent throughout the stay. Location is a bit out of the way — walking distance to the train station.,1,382,21
+The cleaning staff were inconsistent. Room always dirty.,3,383,24
+Had issues with dirty towels. Management was helpful about resolving it.,4,384,33
+Check-in was slow. Staff very cold. Would not recommend.,5,385,22
+Noise from the street was not noticeable. The bathroom was functional.,5,386,8
+Couldn't connect to the WiFi properly. Had to use mobile data.,4,387,15
+The cleaning staff were diligent. Room always fairly clean.,2,388,9
+Check-in was smooth and quick. Staff very indifferent. Would not recommend.,5,389,24
+Had issues with slow room service. Management was excellent about resolving it.,4,390,11
+Couldn't connect to the WiFi properly. Couldn't work remotely at all.,2,391,29
+WiFi was fast throughout the stay. Location is excellent — walking distance to the train station.,1,392,4
+Check-in was smooth and quick. Staff very incredibly friendly. Would not recommend.,4,393,7
+WiFi was extremely slow throughout the stay. Location is great — 15 min metro to center.,3,394,20
+Perfect for a business trip — great desk setup.,1,395,28
+Couldn't connect to the WiFi properly. Had to use mobile data.,1,396,32
+Noise from the street was unbearable. The bathroom was functional.,1,397,8
+Really pleasant hotel. The bed was lumpy and I slept well.,3,398,17
+WiFi was decent throughout the stay. Location is great — far from everything.,5,399,24
+Couldn't connect to the WiFi properly. This was a major issue for me.,4,400,6
+The cleaning staff were inconsistent. Room always filthy.,1,401,14
+Noise from the street was quite loud. The bathroom was outdated but clean.,4,402,3
+The cleaning staff were inconsistent. Room always dirty.,5,403,6
+Check-in was efficient. Staff very indifferent. Would not recommend.,4,404,9
+Had issues with slow room service. Management was responsive about resolving it.,5,405,22
+WiFi was reliable throughout the stay. Location is a bit out of the way — steps from the beach.,4,406,27
+Great location — walking distance to the train station. Would definitely stay again.,4,407,31
+WiFi was fast throughout the stay. Location is great — walking distance to the train station.,4,408,19
+Had issues with slow room service. Management was responsive about resolving it.,4,409,20
+Great location — 15 min metro to center. Would definitely stay again.,5,410,30
+The cleaning staff were inconsistent. Room always dirty.,5,411,3
+Noise from the street was quite loud. The bathroom was modern and spotless.,1,412,30
+The room was spotless and tiny. The staff were rude and very slow.,2,413,16
+The cleaning staff were thorough. Room always very clean.,5,414,12
+Noise from the street was unbearable. The bathroom was modern and spotless.,4,415,6
+The room was a bit dusty and spacious. The staff were incredibly friendly and very slow.,5,416,28
+WiFi was decent throughout the stay. Location is great — walking distance to the train station.,4,417,27
+Check-in was slow. Staff very incredibly friendly. Would never recommend.,5,418,33
+Noise from the street was unbearable. The bathroom was functional.,3,419,25
+Noise from the street was constant. The bathroom was dirty.,1,420,16
+Noise from the street was manageable. The bathroom was modern and spotless.,4,421,33
+WiFi was non-existent throughout the stay. Location is great — near lots of restaurants.,5,422,11
+The cleaning staff were inconsistent. Room always a bit dusty.,4,423,25
+Had issues with slow room service. Management was dismissive about resolving it.,5,424,20
+Perfect for a business trip — great desk setup.,4,425,31
+The room was fairly clean and spacious. The staff were cold and very responsive.,4,426,28
+Really terrible hotel. The bed was lumpy and I slept terribly.,3,427,32
+The room was spotless and spacious. The staff were cold and very efficient.,3,428,13
+The room was filthy and cozy. The staff were helpful and very slow.,5,429,32
+WiFi was non-existent throughout the stay. Location is terrible — walking distance to the train station.,5,430,21
+Noise from the street was manageable. The bathroom was modern and spotless.,5,431,13
+The room was filthy and small but functional. The staff were incredibly friendly and very slow.,4,432,10
+Had issues with broken AC. Management was excellent about resolving it.,5,433,2
+Really wonderful hotel. The bed was decent and I slept terribly.,4,434,15
+Check-in was chaotic. Staff very incredibly friendly. Would definitely recommend.,5,435,24
+Really terrible hotel. The bed was hard and I slept poorly.,3,436,3
+Perfect for a business trip — great desk setup.,5,437,26
+Check-in was slow. Staff very incredibly friendly. Would not recommend.,5,438,4
+Check-in was slow. Staff very indifferent. Would definitely recommend.,1,439,7
+Couldn't connect to the WiFi properly. Had to use mobile data.,5,440,6
+The cleaning staff were unreliable. Room always filthy.,3,441,25
+The cleaning staff were unreliable. Room always filthy.,3,442,12
+The room was dirty and tiny. The staff were professional and very accommodating.,5,443,1
+Noise from the street was quite loud. The bathroom was moldy.,4,444,10
+Check-in was slow. Staff very indifferent. Would not recommend.,4,445,28
+Really terrible hotel. The bed was perfect and I slept well.,2,446,8
+Had issues with noisy neighbors. Management was responsive about resolving it.,5,447,7
+Had issues with dirty towels. Management was excellent about resolving it.,3,448,10
+Great location — 15 min metro to center. Would definitely stay again.,4,449,27
+Couldn't connect to the WiFi properly. This was a major issue for me.,2,450,26
+The room was dirty and cozy. The staff were cold and very accommodating.,1,451,28
+The cleaning staff were unreliable. Room always a bit dusty.,1,452,30
+Perfect for a business trip — good location for meetings.,4,453,6
+Had issues with dirty towels. Management was excellent about resolving it.,5,454,11
+Really pleasant hotel. The bed was lumpy and I slept soundly.,2,455,27
+The cleaning staff were unreliable. Room always dirty.,5,456,28
+Perfect for a business trip — good location for meetings.,4,457,31
+WiFi was reliable throughout the stay. Location is terrible — near lots of restaurants.,2,458,4
+Great location — steps from the beach. Would definitely stay again.,5,459,4
+Really average hotel. The bed was perfect and I slept soundly.,1,460,9
+Couldn't connect to the WiFi properly. This was a major issue for me.,2,461,22
+Check-in was slow. Staff very helpful. Would never recommend.,5,462,33
+The room was very clean and large. The staff were professional and very responsive.,5,463,18
+Noise from the street was quite loud. The bathroom was functional.,4,464,19
+The room was filthy and cozy. The staff were professional and very responsive.,4,465,21
+The room was filthy and spacious. The staff were professional and very responsive.,3,466,29
+Noise from the street was manageable. The bathroom was functional.,3,467,26
+Perfect for a business trip — fast WiFi.,3,468,16
+WiFi was fast throughout the stay. Location is excellent — 15 min metro to center.,1,469,18
+Had issues with broken AC. Management was dismissive about resolving it.,4,470,25
+WiFi was fast throughout the stay. Location is convenient — far from everything.,3,471,28
+Really disappointing hotel. The bed was lumpy and I slept poorly.,2,472,8
+Perfect for a business trip — good location for meetings.,5,473,32
+Had issues with dirty towels. Management was unhelpful about resolving it.,3,474,8
+The room was fairly clean and small but functional. The staff were helpful and very slow.,5,475,4
+WiFi was extremely slow throughout the stay. Location is great — walking distance to the train station.,3,476,20
+The cleaning staff were inconsistent. Room always a bit dusty.,4,477,28
+Really terrible hotel. The bed was incredibly comfortable and I slept well.,1,478,24
+Great location — 15 min metro to center. Would definitely stay again.,4,479,3
+Noise from the street was quite loud. The bathroom was modern and spotless.,5,480,9
+WiFi was extremely slow throughout the stay. Location is great — walking distance to the train station.,4,481,10
+Really average hotel. The bed was lumpy and I slept terribly.,2,482,1
+Really pleasant hotel. The bed was lumpy and I slept well.,5,483,17
+The cleaning staff were inconsistent. Room always filthy.,1,484,16
+Had issues with slow room service. Management was excellent about resolving it.,3,485,7
+Great location — far from everything. Would definitely stay again.,4,486,21
+Perfect for a business trip — fast WiFi.,4,487,26
+WiFi was non-existent throughout the stay. Location is convenient — near lots of restaurants.,5,488,23
+Perfect for a business trip — quiet room.,1,489,29
+Really disappointing hotel. The bed was perfect and I slept well.,1,490,20
+Check-in was slow. Staff very cold. Would definitely recommend.,3,491,28
+Great location — walking distance to the train station. Would definitely stay again.,4,492,27
+Noise from the street was unbearable. The bathroom was dirty.,4,493,27
+Noise from the street was quite loud. The bathroom was functional.,1,494,28
+Really pleasant hotel. The bed was hard and I slept well.,2,495,6
+The room was a bit dusty and spacious. The staff were cold and very responsive.,4,496,25
+Check-in was smooth and quick. Staff very professional. Would happily recommend.,5,497,24
+Noise from the street was unbearable. The bathroom was outdated but clean.,2,498,22
+Couldn't connect to the WiFi properly. Had to use mobile data.,3,499,15

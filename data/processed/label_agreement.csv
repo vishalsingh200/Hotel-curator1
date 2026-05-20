@@ -1,0 +1,6 @@
+attribute,n_labeled,agreement_overall,agreement_relevant_only
+cleanliness,1009,0.863,0.606
+staff_service,1009,0.879,0.685
+wifi,1009,0.873,0.463
+noise,1009,0.886,0.382
+location,1009,0.879,0.5

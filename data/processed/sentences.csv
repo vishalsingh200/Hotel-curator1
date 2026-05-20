@@ -1,0 +1,1010 @@
+review_id,hotel_id,sentence_idx,sentence,review_rating,sentence_id
+0,15,0,WiFi was reliable throughout the stay.,5,0
+0,15,1,Location is excellent — 15 min metro to center.,5,1
+1,30,0,The cleaning staff were excellent.,1,2
+1,30,1,Room always dirty.,1,3
+2,11,0,Had issues with slow room service.,5,4
+2,11,1,Management was dismissive about resolving it.,5,5
+3,3,0,Couldn't connect to the WiFi properly.,4,6
+3,3,1,This was a major issue for me.,4,7
+4,24,0,Couldn't connect to the WiFi properly.,5,8
+4,24,1,This was a major issue for me.,5,9
+5,8,0,Noise from the street was unbearable.,5,10
+5,8,1,The bathroom was dirty.,5,11
+6,2,0,Check-in was efficient.,5,12
+6,2,1,Staff very rude.,5,13
+6,2,2,Would happily recommend.,5,14
+7,13,0,WiFi was reliable throughout the stay.,4,15
+7,13,1,Location is terrible — walking distance to the train station.,4,16
+8,22,0,Check-in was efficient.,1,17
+8,22,1,Staff very rude.,1,18
+8,22,2,Would happily recommend.,1,19
+9,30,0,WiFi was reliable throughout the stay.,5,20
+9,30,1,Location is terrible — near lots of restaurants.,5,21
+10,7,0,The room was filthy and spacious.,5,22
+10,7,1,The staff were incredibly friendly and very efficient.,5,23
+11,32,0,The room was filthy and large.,5,24
+11,32,1,The staff were incredibly friendly and very accommodating.,5,25
+12,26,0,Really average hotel.,4,26
+12,26,1,The bed was incredibly comfortable and I slept soundly.,4,27
+13,5,0,WiFi was extremely slow throughout the stay.,5,28
+13,5,1,Location is excellent — steps from the beach.,5,29
+14,20,0,The room was a bit dusty and large.,1,30
+14,20,1,The staff were indifferent and very accommodating.,1,31
+15,1,0,WiFi was non-existent throughout the stay.,1,32
+15,1,1,Location is terrible — near lots of restaurants.,1,33
+16,20,0,Couldn't connect to the WiFi properly.,1,34
+16,20,1,This was a major issue for me.,1,35
+17,11,0,Couldn't connect to the WiFi properly.,4,36
+17,11,1,Couldn't work remotely at all.,4,37
+18,2,0,WiFi was reliable throughout the stay.,5,38
+18,2,1,Location is a bit out of the way — far from everything.,5,39
+19,13,0,WiFi was fast throughout the stay.,1,40
+19,13,1,Location is excellent — 15 min metro to center.,1,41
+20,20,0,Couldn't connect to the WiFi properly.,3,42
+20,20,1,This was a major issue for me.,3,43
+21,16,0,Great location — 15 min metro to center.,2,44
+21,16,1,Would definitely stay again.,2,45
+22,28,0,Check-in was efficient.,2,46
+22,28,1,Staff very helpful.,2,47
+22,28,2,Would never recommend.,2,48
+23,31,0,Noise from the street was constant.,3,49
+23,31,1,The bathroom was moldy.,3,50
+24,25,0,The cleaning staff were unreliable.,4,51
+24,25,1,Room always fairly clean.,4,52
+25,25,0,Really disappointing hotel.,4,53
+25,25,1,The bed was hard and I slept soundly.,4,54
+26,28,0,Great location — far from everything.,2,55
+26,28,1,Would definitely stay again.,2,56
+27,15,0,Really disappointing hotel.,5,57
+27,15,1,The bed was lumpy and I slept poorly.,5,58
+28,20,0,WiFi was reliable throughout the stay.,3,59
+28,20,1,Location is excellent — 15 min metro to center.,3,60
+29,1,0,WiFi was spotty throughout the stay.,5,61
+29,1,1,Location is great — walking distance to the train station.,5,62
+30,18,0,Great location — near lots of restaurants.,2,63
+30,18,1,Would definitely stay again.,2,64
+31,6,0,The cleaning staff were unreliable.,4,65
+31,6,1,Room always very clean.,4,66
+32,22,0,Noise from the street was quite loud.,5,67
+32,22,1,The bathroom was functional.,5,68
+33,13,0,Couldn't connect to the WiFi properly.,2,69
+33,13,1,This was a major issue for me.,2,70
+34,22,0,Check-in was efficient.,5,71
+34,22,1,Staff very helpful.,5,72
+34,22,2,Would never recommend.,5,73
+35,29,0,Really wonderful hotel.,5,74
+35,29,1,The bed was perfect and I slept soundly.,5,75
+36,29,0,The cleaning staff were diligent.,5,76
+36,29,1,Room always fairly clean.,5,77
+37,4,0,Perfect for a business trip — great desk setup.,2,78
+38,2,0,Really average hotel.,4,79
+38,2,1,The bed was hard and I slept poorly.,4,80
+39,27,0,WiFi was non-existent throughout the stay.,5,81
+39,27,1,Location is convenient — 15 min metro to center.,5,82
+40,27,0,Couldn't connect to the WiFi properly.,5,83
+40,27,1,Had to use mobile data.,5,84
+41,27,0,The room was very clean and large.,1,85
+41,27,1,The staff were professional and very efficient.,1,86
+42,5,0,WiFi was non-existent throughout the stay.,3,87
+42,5,1,Location is great — steps from the beach.,3,88
+43,16,0,Check-in was chaotic.,4,89
+43,16,1,Staff very indifferent.,4,90
+43,16,2,Would not recommend.,4,91
+44,10,0,Perfect for a business trip — great desk setup.,5,92
+45,7,0,WiFi was non-existent throughout the stay.,2,93
+45,7,1,Location is excellent — far from everything.,2,94
+46,32,0,The cleaning staff were diligent.,4,95
+46,32,1,Room always very clean.,4,96
+47,25,0,Perfect for a business trip — quiet room.,4,97
+48,9,0,The cleaning staff were diligent.,4,98
+48,9,1,Room always spotless.,4,99
+49,17,0,WiFi was fast throughout the stay.,3,100
+49,17,1,Location is terrible — far from everything.,3,101
+50,24,0,The cleaning staff were thorough.,5,102
+50,24,1,Room always fairly clean.,5,103
+51,7,0,WiFi was extremely slow throughout the stay.,2,104
+51,7,1,Location is terrible — far from everything.,2,105
+52,24,0,Noise from the street was not noticeable.,4,106
+52,24,1,The bathroom was dirty.,4,107
+53,14,0,WiFi was fast throughout the stay.,2,108
+53,14,1,Location is a bit out of the way — far from everything.,2,109
+54,12,0,Perfect for a business trip — quiet room.,1,110
+55,2,0,Check-in was smooth and quick.,5,111
+55,2,1,Staff very cold.,5,112
+55,2,2,Would never recommend.,5,113
+56,8,0,The room was a bit dusty and tiny.,2,114
+56,8,1,The staff were rude and very accommodating.,2,115
+57,6,0,Had issues with dirty towels.,2,116
+57,6,1,Management was responsive about resolving it.,2,117
+58,7,0,WiFi was reliable throughout the stay.,5,118
+58,7,1,Location is terrible — walking distance to the train station.,5,119
+59,12,0,Perfect for a business trip — quiet room.,1,120
+60,20,0,Check-in was smooth and quick.,5,121
+60,20,1,Staff very professional.,5,122
+60,20,2,Would happily recommend.,5,123
+61,28,0,Couldn't connect to the WiFi properly.,5,124
+61,28,1,Had to use mobile data.,5,125
+62,28,0,WiFi was fast throughout the stay.,5,126
+62,28,1,Location is great — steps from the beach.,5,127
+63,19,0,Really wonderful hotel.,5,128
+63,19,1,The bed was hard and I slept soundly.,5,129
+64,5,0,WiFi was extremely slow throughout the stay.,3,130
+64,5,1,Location is a bit out of the way — far from everything.,3,131
+65,21,0,Had issues with broken AC.,5,132
+65,21,1,Management was helpful about resolving it.,5,133
+66,6,0,Couldn't connect to the WiFi properly.,2,134
+66,6,1,Had to use mobile data.,2,135
+67,3,0,Perfect for a business trip — fast WiFi.,3,136
+68,22,0,Noise from the street was constant.,3,137
+68,22,1,The bathroom was modern and spotless.,3,138
+69,24,0,WiFi was non-existent throughout the stay.,1,139
+69,24,1,Location is a bit out of the way — near lots of restaurants.,1,140
+70,11,0,Check-in was smooth and quick.,3,141
+70,11,1,Staff very professional.,3,142
+70,11,2,Would not recommend.,3,143
+71,33,0,The cleaning staff were unreliable.,5,144
+71,33,1,Room always spotless.,5,145
+72,6,0,Had issues with slow room service.,5,146
+72,6,1,Management was unhelpful about resolving it.,5,147
+73,19,0,Noise from the street was not noticeable.,1,148
+73,19,1,The bathroom was outdated but clean.,1,149
+74,27,0,The cleaning staff were diligent.,4,150
+74,27,1,Room always filthy.,4,151
+75,6,0,Perfect for a business trip — good location for meetings.,3,152
+76,22,0,Had issues with dirty towels.,5,153
+76,22,1,Management was responsive about resolving it.,5,154
+77,17,0,Really wonderful hotel.,5,155
+77,17,1,The bed was hard and I slept soundly.,5,156
+78,28,0,The room was filthy and cozy.,2,157
+78,28,1,The staff were professional and very slow.,2,158
+79,28,0,WiFi was decent throughout the stay.,5,159
+79,28,1,Location is excellent — walking distance to the train station.,5,160
+80,29,0,Check-in was smooth and quick.,3,161
+80,29,1,Staff very incredibly friendly.,3,162
+80,29,2,Would happily recommend.,3,163
+81,14,0,Couldn't connect to the WiFi properly.,5,164
+81,14,1,This was a major issue for me.,5,165
+82,13,0,Perfect for a business trip — great desk setup.,2,166
+83,21,0,Really disappointing hotel.,3,167
+83,21,1,The bed was perfect and I slept well.,3,168
+84,19,0,WiFi was reliable throughout the stay.,5,169
+84,19,1,Location is terrible — 15 min metro to center.,5,170
+85,6,0,WiFi was reliable throughout the stay.,1,171
+85,6,1,Location is convenient — 15 min metro to center.,1,172
+86,27,0,The room was filthy and large.,5,173
+86,27,1,The staff were professional and very responsive.,5,174
+87,10,0,The cleaning staff were inconsistent.,4,175
+87,10,1,Room always a bit dusty.,4,176
+88,16,0,WiFi was reliable throughout the stay.,5,177
+88,16,1,Location is great — far from everything.,5,178
+89,4,0,Noise from the street was not noticeable.,5,179
+89,4,1,The bathroom was dirty.,5,180
+90,13,0,Perfect for a business trip — quiet room.,3,181
+91,33,0,Perfect for a business trip — quiet room.,5,182
+92,25,0,Had issues with broken AC.,3,183
+92,25,1,Management was excellent about resolving it.,3,184
+93,31,0,Really average hotel.,5,185
+93,31,1,The bed was hard and I slept well.,5,186
+94,31,0,Had issues with dirty towels.,5,187
+94,31,1,Management was responsive about resolving it.,5,188
+95,18,0,Couldn't connect to the WiFi properly.,4,189
+95,18,1,Had to use mobile data.,4,190
+96,27,0,Had issues with noisy neighbors.,3,191
+96,27,1,Management was responsive about resolving it.,3,192
+97,20,0,The cleaning staff were inconsistent.,1,193
+97,20,1,Room always a bit dusty.,1,194
+98,19,0,Perfect for a business trip — fast WiFi.,5,195
+99,18,0,Perfect for a business trip — great desk setup.,5,196
+100,9,0,Couldn't connect to the WiFi properly.,4,197
+100,9,1,This was a major issue for me.,4,198
+101,11,0,The cleaning staff were unreliable.,3,199
+101,11,1,Room always very clean.,3,200
+102,2,0,Couldn't connect to the WiFi properly.,4,201
+102,2,1,Had to use mobile data.,4,202
+103,24,0,Great location — walking distance to the train station.,5,203
+103,24,1,Would definitely stay again.,5,204
+104,15,0,Great location — near lots of restaurants.,5,205
+104,15,1,Would definitely stay again.,5,206
+105,3,0,Noise from the street was manageable.,4,207
+105,3,1,The bathroom was functional.,4,208
+106,4,0,Great location — 15 min metro to center.,4,209
+106,4,1,Would definitely stay again.,4,210
+107,10,0,Had issues with slow room service.,4,211
+107,10,1,Management was responsive about resolving it.,4,212
+108,3,0,The cleaning staff were thorough.,5,213
+108,3,1,Room always spotless.,5,214
+109,19,0,WiFi was spotty throughout the stay.,5,215
+109,19,1,Location is great — far from everything.,5,216
+110,2,0,Great location — far from everything.,3,217
+110,2,1,Would definitely stay again.,3,218
+111,11,0,Check-in was chaotic.,5,219
+111,11,1,Staff very indifferent.,5,220
+111,11,2,Would not recommend.,5,221
+112,4,0,Really wonderful hotel.,5,222
+112,4,1,The bed was incredibly comfortable and I slept soundly.,5,223
+113,10,0,Perfect for a business trip — fast WiFi.,2,224
+114,25,0,Noise from the street was unbearable.,5,225
+114,25,1,The bathroom was moldy.,5,226
+115,18,0,Had issues with slow room service.,2,227
+115,18,1,Management was dismissive about resolving it.,2,228
+116,33,0,Had issues with dirty towels.,2,229
+116,33,1,Management was helpful about resolving it.,2,230
+117,12,0,Couldn't connect to the WiFi properly.,5,231
+117,12,1,Had to use mobile data.,5,232
+118,18,0,Perfect for a business trip — good location for meetings.,5,233
+119,27,0,WiFi was spotty throughout the stay.,4,234
+119,27,1,Location is terrible — 15 min metro to center.,4,235
+120,5,0,Great location — near lots of restaurants.,5,236
+120,5,1,Would definitely stay again.,5,237
+121,9,0,Couldn't connect to the WiFi properly.,5,238
+121,9,1,This was a major issue for me.,5,239
+122,12,0,Check-in was efficient.,4,240
+122,12,1,Staff very cold.,4,241
+122,12,2,Would not recommend.,4,242
+123,26,0,Had issues with slow room service.,5,243
+123,26,1,Management was excellent about resolving it.,5,244
+124,15,0,Had issues with noisy neighbors.,4,245
+124,15,1,Management was excellent about resolving it.,4,246
+125,20,0,Had issues with noisy neighbors.,5,247
+125,20,1,Management was excellent about resolving it.,5,248
+126,11,0,Couldn't connect to the WiFi properly.,3,249
+126,11,1,Couldn't work remotely at all.,3,250
+127,7,0,Couldn't connect to the WiFi properly.,2,251
+127,7,1,Had to use mobile data.,2,252
+128,6,0,Had issues with slow room service.,4,253
+128,6,1,Management was unhelpful about resolving it.,4,254
+129,32,0,Really pleasant hotel.,3,255
+129,32,1,The bed was perfect and I slept terribly.,3,256
+130,6,0,Check-in was chaotic.,3,257
+130,6,1,Staff very professional.,3,258
+130,6,2,Would never recommend.,3,259
+131,14,0,Perfect for a business trip — fast WiFi.,5,260
+132,23,0,Great location — far from everything.,1,261
+132,23,1,Would definitely stay again.,1,262
+133,16,0,Had issues with broken AC.,5,263
+133,16,1,Management was responsive about resolving it.,5,264
+134,30,0,Great location — steps from the beach.,2,265
+134,30,1,Would definitely stay again.,2,266
+135,8,0,Couldn't connect to the WiFi properly.,1,267
+135,8,1,Had to use mobile data.,1,268
+136,28,0,Really pleasant hotel.,4,269
+136,28,1,The bed was lumpy and I slept soundly.,4,270
+137,6,0,WiFi was spotty throughout the stay.,5,271
+137,6,1,Location is excellent — near lots of restaurants.,5,272
+138,6,0,WiFi was reliable throughout the stay.,4,273
+138,6,1,Location is a bit out of the way — near lots of restaurants.,4,274
+139,19,0,WiFi was decent throughout the stay.,5,275
+139,19,1,Location is a bit out of the way — far from everything.,5,276
+140,5,0,The room was very clean and tiny.,5,277
+140,5,1,The staff were rude and very accommodating.,5,278
+141,6,0,The room was dirty and spacious.,4,279
+141,6,1,The staff were incredibly friendly and very slow.,4,280
+142,1,0,Had issues with noisy neighbors.,2,281
+142,1,1,Management was dismissive about resolving it.,2,282
+143,5,0,Really average hotel.,4,283
+143,5,1,The bed was decent and I slept poorly.,4,284
+144,3,0,The cleaning staff were unreliable.,4,285
+144,3,1,Room always a bit dusty.,4,286
+145,15,0,The cleaning staff were excellent.,3,287
+145,15,1,Room always fairly clean.,3,288
+146,13,0,Had issues with broken AC.,5,289
+146,13,1,Management was helpful about resolving it.,5,290
+147,10,0,Had issues with broken AC.,1,291
+147,10,1,Management was helpful about resolving it.,1,292
+148,19,0,Check-in was chaotic.,4,293
+148,19,1,Staff very helpful.,4,294
+148,19,2,Would definitely recommend.,4,295
+149,8,0,Check-in was smooth and quick.,5,296
+149,8,1,Staff very cold.,5,297
+149,8,2,Would happily recommend.,5,298
+150,20,0,Had issues with broken AC.,1,299
+150,20,1,Management was dismissive about resolving it.,1,300
+151,17,0,Check-in was smooth and quick.,2,301
+151,17,1,Staff very rude.,2,302
+151,17,2,Would definitely recommend.,2,303
+152,14,0,WiFi was reliable throughout the stay.,5,304
+152,14,1,Location is excellent — far from everything.,5,305
+153,16,0,Really terrible hotel.,4,306
+153,16,1,The bed was decent and I slept poorly.,4,307
+154,31,0,Had issues with broken AC.,1,308
+154,31,1,Management was excellent about resolving it.,1,309
+155,2,0,Had issues with broken AC.,5,310
+155,2,1,Management was unhelpful about resolving it.,5,311
+156,9,0,Couldn't connect to the WiFi properly.,4,312
+156,9,1,Couldn't work remotely at all.,4,313
+157,32,0,Couldn't connect to the WiFi properly.,5,314
+157,32,1,Had to use mobile data.,5,315
+158,7,0,Couldn't connect to the WiFi properly.,4,316
+158,7,1,This was a major issue for me.,4,317
+159,4,0,The cleaning staff were thorough.,1,318
+159,4,1,Room always very clean.,1,319
+160,17,0,Great location — far from everything.,5,320
+160,17,1,Would definitely stay again.,5,321
+161,27,0,WiFi was reliable throughout the stay.,4,322
+161,27,1,Location is excellent — 15 min metro to center.,4,323
+162,7,0,Had issues with dirty towels.,4,324
+162,7,1,Management was unhelpful about resolving it.,4,325
+163,3,0,The room was very clean and cozy.,5,326
+163,3,1,The staff were cold and very slow.,5,327
+164,16,0,Check-in was chaotic.,5,328
+164,16,1,Staff very professional.,5,329
+164,16,2,Would happily recommend.,5,330
+165,28,0,The cleaning staff were diligent.,2,331
+165,28,1,Room always fairly clean.,2,332
+166,10,0,Noise from the street was constant.,3,333
+166,10,1,The bathroom was outdated but clean.,3,334
+167,3,0,Perfect for a business trip — great desk setup.,5,335
+168,6,0,Great location — walking distance to the train station.,5,336
+168,6,1,Would definitely stay again.,5,337
+169,4,0,Noise from the street was quite loud.,4,338
+169,4,1,The bathroom was moldy.,4,339
+170,23,0,Noise from the street was not noticeable.,5,340
+170,23,1,The bathroom was modern and spotless.,5,341
+171,1,0,Really terrible hotel.,3,342
+171,1,1,The bed was decent and I slept well.,3,343
+172,7,0,Noise from the street was unbearable.,4,344
+172,7,1,The bathroom was outdated but clean.,4,345
+173,27,0,The cleaning staff were diligent.,4,346
+173,27,1,Room always spotless.,4,347
+174,6,0,Great location — 15 min metro to center.,5,348
+174,6,1,Would definitely stay again.,5,349
+175,25,0,Noise from the street was unbearable.,2,350
+175,25,1,The bathroom was modern and spotless.,2,351
+176,29,0,Had issues with broken AC.,1,352
+176,29,1,Management was dismissive about resolving it.,1,353
+177,13,0,Check-in was chaotic.,5,354
+177,13,1,Staff very indifferent.,5,355
+177,13,2,Would never recommend.,5,356
+178,28,0,The room was filthy and spacious.,5,357
+178,28,1,The staff were cold and very responsive.,5,358
+179,7,0,Really pleasant hotel.,1,359
+179,7,1,The bed was decent and I slept well.,1,360
+180,7,0,The room was spotless and spacious.,5,361
+180,7,1,The staff were rude and very efficient.,5,362
+181,14,0,Had issues with dirty towels.,5,363
+181,14,1,Management was responsive about resolving it.,5,364
+182,4,0,The cleaning staff were diligent.,5,365
+182,4,1,Room always fairly clean.,5,366
+183,12,0,WiFi was non-existent throughout the stay.,5,367
+183,12,1,Location is convenient — steps from the beach.,5,368
+184,2,0,WiFi was spotty throughout the stay.,5,369
+184,2,1,Location is a bit out of the way — steps from the beach.,5,370
+185,23,0,Really average hotel.,5,371
+185,23,1,The bed was lumpy and I slept soundly.,5,372
+186,26,0,Great location — 15 min metro to center.,5,373
+186,26,1,Would definitely stay again.,5,374
+187,30,0,Noise from the street was not noticeable.,4,375
+187,30,1,The bathroom was modern and spotless.,4,376
+188,3,0,Couldn't connect to the WiFi properly.,2,377
+188,3,1,Couldn't work remotely at all.,2,378
+189,29,0,Really pleasant hotel.,2,379
+189,29,1,The bed was decent and I slept soundly.,2,380
+190,27,0,The cleaning staff were diligent.,5,381
+190,27,1,Room always filthy.,5,382
+191,23,0,Perfect for a business trip — great desk setup.,4,383
+192,4,0,Really terrible hotel.,1,384
+192,4,1,The bed was hard and I slept terribly.,1,385
+193,25,0,Noise from the street was quite loud.,1,386
+193,25,1,The bathroom was dirty.,1,387
+194,33,0,Great location — near lots of restaurants.,3,388
+194,33,1,Would definitely stay again.,3,389
+195,32,0,WiFi was extremely slow throughout the stay.,4,390
+195,32,1,Location is convenient — near lots of restaurants.,4,391
+196,19,0,Perfect for a business trip — quiet room.,5,392
+197,32,0,Noise from the street was not noticeable.,5,393
+197,32,1,The bathroom was outdated but clean.,5,394
+198,30,0,The room was fairly clean and cozy.,1,395
+198,30,1,The staff were professional and very accommodating.,1,396
+199,8,0,Couldn't connect to the WiFi properly.,5,397
+199,8,1,This was a major issue for me.,5,398
+200,15,0,Had issues with slow room service.,3,399
+200,15,1,Management was excellent about resolving it.,3,400
+201,14,0,Really average hotel.,5,401
+201,14,1,The bed was incredibly comfortable and I slept well.,5,402
+202,7,0,Great location — 15 min metro to center.,4,403
+202,7,1,Would definitely stay again.,4,404
+203,21,0,Noise from the street was manageable.,5,405
+203,21,1,The bathroom was outdated but clean.,5,406
+204,9,0,Great location — far from everything.,4,407
+204,9,1,Would definitely stay again.,4,408
+205,15,0,Had issues with slow room service.,5,409
+205,15,1,Management was responsive about resolving it.,5,410
+206,23,0,Perfect for a business trip — great desk setup.,5,411
+207,12,0,The room was very clean and tiny.,4,412
+207,12,1,The staff were helpful and very accommodating.,4,413
+208,5,0,Great location — steps from the beach.,4,414
+208,5,1,Would definitely stay again.,4,415
+209,2,0,Had issues with slow room service.,5,416
+209,2,1,Management was responsive about resolving it.,5,417
+210,29,0,Noise from the street was manageable.,4,418
+210,29,1,The bathroom was outdated but clean.,4,419
+211,13,0,Perfect for a business trip — fast WiFi.,1,420
+212,15,0,Had issues with slow room service.,5,421
+212,15,1,Management was dismissive about resolving it.,5,422
+213,25,0,The cleaning staff were thorough.,1,423
+213,25,1,Room always a bit dusty.,1,424
+214,24,0,Noise from the street was constant.,3,425
+214,24,1,The bathroom was dirty.,3,426
+215,25,0,Had issues with dirty towels.,3,427
+215,25,1,Management was unhelpful about resolving it.,3,428
+216,32,0,The room was spotless and cozy.,3,429
+216,32,1,The staff were rude and very efficient.,3,430
+217,23,0,The cleaning staff were thorough.,5,431
+217,23,1,Room always spotless.,5,432
+218,33,0,Great location — walking distance to the train station.,5,433
+218,33,1,Would definitely stay again.,5,434
+219,8,0,WiFi was decent throughout the stay.,5,435
+219,8,1,Location is excellent — 15 min metro to center.,5,436
+220,21,0,Check-in was slow.,5,437
+220,21,1,Staff very cold.,5,438
+220,21,2,Would definitely recommend.,5,439
+221,6,0,Couldn't connect to the WiFi properly.,2,440
+221,6,1,Couldn't work remotely at all.,2,441
+222,3,0,The cleaning staff were unreliable.,5,442
+222,3,1,Room always dirty.,5,443
+223,18,0,Had issues with dirty towels.,4,444
+223,18,1,Management was responsive about resolving it.,4,445
+224,28,0,The cleaning staff were diligent.,4,446
+224,28,1,Room always dirty.,4,447
+225,4,0,Great location — near lots of restaurants.,3,448
+225,4,1,Would definitely stay again.,3,449
+226,23,0,Noise from the street was quite loud.,4,450
+226,23,1,The bathroom was modern and spotless.,4,451
+227,21,0,Couldn't connect to the WiFi properly.,5,452
+227,21,1,Couldn't work remotely at all.,5,453
+228,26,0,Check-in was efficient.,3,454
+228,26,1,Staff very indifferent.,3,455
+228,26,2,Would definitely recommend.,3,456
+229,9,0,WiFi was fast throughout the stay.,3,457
+229,9,1,Location is a bit out of the way — 15 min metro to center.,3,458
+230,31,0,Had issues with slow room service.,5,459
+230,31,1,Management was unhelpful about resolving it.,5,460
+231,1,0,Had issues with noisy neighbors.,4,461
+231,1,1,Management was helpful about resolving it.,4,462
+232,18,0,Great location — near lots of restaurants.,4,463
+232,18,1,Would definitely stay again.,4,464
+233,10,0,Check-in was chaotic.,1,465
+233,10,1,Staff very professional.,1,466
+233,10,2,Would not recommend.,1,467
+234,30,0,The room was dirty and spacious.,5,468
+234,30,1,The staff were helpful and very accommodating.,5,469
+235,13,0,The room was fairly clean and spacious.,1,470
+235,13,1,The staff were helpful and very accommodating.,1,471
+236,8,0,The cleaning staff were excellent.,4,472
+236,8,1,Room always filthy.,4,473
+237,22,0,Noise from the street was not noticeable.,2,474
+237,22,1,The bathroom was modern and spotless.,2,475
+238,17,0,The room was spotless and small but functional.,3,476
+238,17,1,The staff were cold and very responsive.,3,477
+239,24,0,The room was a bit dusty and tiny.,4,478
+239,24,1,The staff were indifferent and very slow.,4,479
+240,27,0,The cleaning staff were inconsistent.,5,480
+240,27,1,Room always spotless.,5,481
+241,24,0,Couldn't connect to the WiFi properly.,1,482
+241,24,1,This was a major issue for me.,1,483
+242,14,0,Noise from the street was constant.,2,484
+242,14,1,The bathroom was dirty.,2,485
+243,11,0,Had issues with dirty towels.,2,486
+243,11,1,Management was helpful about resolving it.,2,487
+244,25,0,Really terrible hotel.,4,488
+244,25,1,The bed was hard and I slept poorly.,4,489
+245,33,0,Had issues with broken AC.,4,490
+245,33,1,Management was dismissive about resolving it.,4,491
+246,5,0,Had issues with noisy neighbors.,4,492
+246,5,1,Management was unhelpful about resolving it.,4,493
+247,4,0,Couldn't connect to the WiFi properly.,5,494
+247,4,1,Had to use mobile data.,5,495
+248,6,0,Check-in was smooth and quick.,5,496
+248,6,1,Staff very professional.,5,497
+248,6,2,Would happily recommend.,5,498
+249,5,0,The cleaning staff were unreliable.,4,499
+249,5,1,Room always dirty.,4,500
+250,3,0,Check-in was smooth and quick.,5,501
+250,3,1,Staff very cold.,5,502
+250,3,2,Would not recommend.,5,503
+251,14,0,Noise from the street was not noticeable.,4,504
+251,14,1,The bathroom was outdated but clean.,4,505
+252,5,0,Had issues with dirty towels.,1,506
+252,5,1,Management was excellent about resolving it.,1,507
+253,2,0,Great location — far from everything.,5,508
+253,2,1,Would definitely stay again.,5,509
+254,10,0,The room was very clean and large.,4,510
+254,10,1,The staff were professional and very slow.,4,511
+255,20,0,Couldn't connect to the WiFi properly.,3,512
+255,20,1,This was a major issue for me.,3,513
+256,13,0,Had issues with dirty towels.,3,514
+256,13,1,Management was helpful about resolving it.,3,515
+257,12,0,WiFi was extremely slow throughout the stay.,5,516
+257,12,1,Location is terrible — 15 min metro to center.,5,517
+258,30,0,Great location — walking distance to the train station.,5,518
+258,30,1,Would definitely stay again.,5,519
+259,13,0,Noise from the street was constant.,1,520
+259,13,1,The bathroom was modern and spotless.,1,521
+260,27,0,Check-in was chaotic.,5,522
+260,27,1,Staff very professional.,5,523
+260,27,2,Would never recommend.,5,524
+261,25,0,Couldn't connect to the WiFi properly.,3,525
+261,25,1,This was a major issue for me.,3,526
+262,17,0,Had issues with noisy neighbors.,1,527
+262,17,1,Management was responsive about resolving it.,1,528
+263,4,0,The room was a bit dusty and tiny.,4,529
+263,4,1,The staff were rude and very accommodating.,4,530
+264,24,0,Really terrible hotel.,5,531
+264,24,1,The bed was perfect and I slept poorly.,5,532
+265,4,0,The room was spotless and small but functional.,4,533
+265,4,1,The staff were professional and very slow.,4,534
+266,12,0,WiFi was non-existent throughout the stay.,5,535
+266,12,1,Location is terrible — far from everything.,5,536
+267,5,0,Perfect for a business trip — quiet room.,4,537
+268,10,0,Check-in was slow.,5,538
+268,10,1,Staff very indifferent.,5,539
+268,10,2,Would not recommend.,5,540
+269,2,0,The cleaning staff were excellent.,4,541
+269,2,1,Room always dirty.,4,542
+270,12,0,Couldn't connect to the WiFi properly.,4,543
+270,12,1,Couldn't work remotely at all.,4,544
+271,3,0,WiFi was spotty throughout the stay.,4,545
+271,3,1,Location is terrible — walking distance to the train station.,4,546
+272,19,0,The cleaning staff were excellent.,4,547
+272,19,1,Room always a bit dusty.,4,548
+273,16,0,Check-in was smooth and quick.,4,549
+273,16,1,Staff very rude.,4,550
+273,16,2,Would happily recommend.,4,551
+274,20,0,Really pleasant hotel.,5,552
+274,20,1,The bed was incredibly comfortable and I slept terribly.,5,553
+275,22,0,Couldn't connect to the WiFi properly.,3,554
+275,22,1,Couldn't work remotely at all.,3,555
+276,30,0,Couldn't connect to the WiFi properly.,4,556
+276,30,1,Had to use mobile data.,4,557
+277,8,0,Great location — steps from the beach.,5,558
+277,8,1,Would definitely stay again.,5,559
+278,10,0,Perfect for a business trip — great desk setup.,1,560
+279,9,0,Really pleasant hotel.,5,561
+279,9,1,The bed was decent and I slept poorly.,5,562
+280,12,0,Check-in was chaotic.,4,563
+280,12,1,Staff very indifferent.,4,564
+280,12,2,Would not recommend.,4,565
+281,27,0,The cleaning staff were inconsistent.,3,566
+281,27,1,Room always very clean.,3,567
+282,24,0,The cleaning staff were thorough.,5,568
+282,24,1,Room always filthy.,5,569
+283,22,0,The room was spotless and large.,1,570
+283,22,1,The staff were rude and very slow.,1,571
+284,2,0,Had issues with broken AC.,4,572
+284,2,1,Management was unhelpful about resolving it.,4,573
+285,16,0,Check-in was smooth and quick.,4,574
+285,16,1,Staff very helpful.,4,575
+285,16,2,Would happily recommend.,4,576
+286,4,0,The cleaning staff were unreliable.,2,577
+286,4,1,Room always very clean.,2,578
+287,23,0,Really disappointing hotel.,2,579
+287,23,1,The bed was hard and I slept terribly.,2,580
+288,5,0,Great location — far from everything.,1,581
+288,5,1,Would definitely stay again.,1,582
+289,6,0,The room was a bit dusty and spacious.,2,583
+289,6,1,The staff were indifferent and very accommodating.,2,584
+290,25,0,Perfect for a business trip — fast WiFi.,5,585
+291,17,0,Couldn't connect to the WiFi properly.,5,586
+291,17,1,This was a major issue for me.,5,587
+292,28,0,WiFi was spotty throughout the stay.,5,588
+292,28,1,Location is excellent — steps from the beach.,5,589
+293,30,0,Great location — steps from the beach.,2,590
+293,30,1,Would definitely stay again.,2,591
+294,25,0,Check-in was chaotic.,5,592
+294,25,1,Staff very helpful.,5,593
+294,25,2,Would happily recommend.,5,594
+295,3,0,WiFi was fast throughout the stay.,2,595
+295,3,1,Location is excellent — far from everything.,2,596
+296,13,0,Really pleasant hotel.,2,597
+296,13,1,The bed was incredibly comfortable and I slept poorly.,2,598
+297,24,0,Great location — 15 min metro to center.,3,599
+297,24,1,Would definitely stay again.,3,600
+298,14,0,Had issues with dirty towels.,3,601
+298,14,1,Management was helpful about resolving it.,3,602
+299,8,0,Really terrible hotel.,4,603
+299,8,1,The bed was incredibly comfortable and I slept well.,4,604
+300,28,0,Had issues with noisy neighbors.,4,605
+300,28,1,Management was dismissive about resolving it.,4,606
+301,15,0,Check-in was smooth and quick.,5,607
+301,15,1,Staff very rude.,5,608
+301,15,2,Would definitely recommend.,5,609
+302,25,0,WiFi was non-existent throughout the stay.,3,610
+302,25,1,Location is a bit out of the way — near lots of restaurants.,3,611
+303,22,0,Couldn't connect to the WiFi properly.,3,612
+303,22,1,Couldn't work remotely at all.,3,613
+304,28,0,Noise from the street was manageable.,5,614
+304,28,1,The bathroom was moldy.,5,615
+305,1,0,Perfect for a business trip — great desk setup.,2,616
+306,1,0,Great location — walking distance to the train station.,5,617
+306,1,1,Would definitely stay again.,5,618
+307,30,0,WiFi was decent throughout the stay.,5,619
+307,30,1,Location is a bit out of the way — far from everything.,5,620
+308,18,0,Perfect for a business trip — quiet room.,5,621
+309,6,0,Had issues with noisy neighbors.,2,622
+309,6,1,Management was responsive about resolving it.,2,623
+310,29,0,Great location — walking distance to the train station.,5,624
+310,29,1,Would definitely stay again.,5,625
+311,15,0,The room was fairly clean and cozy.,4,626
+311,15,1,The staff were incredibly friendly and very accommodating.,4,627
+312,21,0,The cleaning staff were diligent.,1,628
+312,21,1,Room always fairly clean.,1,629
+313,10,0,Perfect for a business trip — good location for meetings.,5,630
+314,2,0,The cleaning staff were inconsistent.,4,631
+314,2,1,Room always fairly clean.,4,632
+315,32,0,Great location — walking distance to the train station.,4,633
+315,32,1,Would definitely stay again.,4,634
+316,29,0,Couldn't connect to the WiFi properly.,4,635
+316,29,1,Had to use mobile data.,4,636
+317,1,0,Great location — near lots of restaurants.,2,637
+317,1,1,Would definitely stay again.,2,638
+318,2,0,Great location — 15 min metro to center.,4,639
+318,2,1,Would definitely stay again.,4,640
+319,17,0,The room was very clean and small but functional.,5,641
+319,17,1,The staff were professional and very efficient.,5,642
+320,19,0,The cleaning staff were excellent.,1,643
+320,19,1,Room always filthy.,1,644
+321,19,0,Check-in was slow.,3,645
+321,19,1,Staff very indifferent.,3,646
+321,19,2,Would not recommend.,3,647
+322,23,0,Couldn't connect to the WiFi properly.,5,648
+322,23,1,Had to use mobile data.,5,649
+323,6,0,Check-in was efficient.,3,650
+323,6,1,Staff very helpful.,3,651
+323,6,2,Would happily recommend.,3,652
+324,7,0,Great location — walking distance to the train station.,1,653
+324,7,1,Would definitely stay again.,1,654
+325,1,0,WiFi was reliable throughout the stay.,2,655
+325,1,1,Location is convenient — walking distance to the train station.,2,656
+326,14,0,Had issues with broken AC.,5,657
+326,14,1,Management was dismissive about resolving it.,5,658
+327,20,0,Had issues with noisy neighbors.,5,659
+327,20,1,Management was helpful about resolving it.,5,660
+328,26,0,The cleaning staff were unreliable.,5,661
+328,26,1,Room always very clean.,5,662
+329,26,0,Perfect for a business trip — quiet room.,5,663
+330,10,0,The cleaning staff were inconsistent.,5,664
+330,10,1,Room always dirty.,5,665
+331,25,0,Check-in was slow.,2,666
+331,25,1,Staff very incredibly friendly.,2,667
+331,25,2,Would not recommend.,2,668
+332,31,0,The cleaning staff were inconsistent.,5,669
+332,31,1,Room always fairly clean.,5,670
+333,22,0,Had issues with broken AC.,1,671
+333,22,1,Management was dismissive about resolving it.,1,672
+334,3,0,Great location — walking distance to the train station.,5,673
+334,3,1,Would definitely stay again.,5,674
+335,32,0,The cleaning staff were thorough.,5,675
+335,32,1,Room always filthy.,5,676
+336,22,0,Had issues with broken AC.,2,677
+336,22,1,Management was unhelpful about resolving it.,2,678
+337,2,0,Check-in was slow.,3,679
+337,2,1,Staff very indifferent.,3,680
+337,2,2,Would happily recommend.,3,681
+338,27,0,Had issues with broken AC.,5,682
+338,27,1,Management was responsive about resolving it.,5,683
+339,28,0,Couldn't connect to the WiFi properly.,5,684
+339,28,1,Couldn't work remotely at all.,5,685
+340,6,0,The room was very clean and cozy.,5,686
+340,6,1,The staff were professional and very responsive.,5,687
+341,10,0,Great location — walking distance to the train station.,4,688
+341,10,1,Would definitely stay again.,4,689
+342,24,0,WiFi was spotty throughout the stay.,5,690
+342,24,1,Location is convenient — 15 min metro to center.,5,691
+343,16,0,Check-in was efficient.,2,692
+343,16,1,Staff very incredibly friendly.,2,693
+343,16,2,Would never recommend.,2,694
+344,27,0,Check-in was slow.,5,695
+344,27,1,Staff very rude.,5,696
+344,27,2,Would never recommend.,5,697
+345,9,0,Perfect for a business trip — great desk setup.,4,698
+346,2,0,Perfect for a business trip — great desk setup.,1,699
+347,28,0,Had issues with dirty towels.,1,700
+347,28,1,Management was responsive about resolving it.,1,701
+348,27,0,The cleaning staff were diligent.,3,702
+348,27,1,Room always filthy.,3,703
+349,5,0,Really average hotel.,4,704
+349,5,1,The bed was perfect and I slept terribly.,4,705
+350,17,0,WiFi was reliable throughout the stay.,3,706
+350,17,1,Location is a bit out of the way — far from everything.,3,707
+351,17,0,Really terrible hotel.,4,708
+351,17,1,The bed was hard and I slept well.,4,709
+352,30,0,Perfect for a business trip — quiet room.,3,710
+353,1,0,Great location — steps from the beach.,4,711
+353,1,1,Would definitely stay again.,4,712
+354,30,0,Had issues with noisy neighbors.,5,713
+354,30,1,Management was excellent about resolving it.,5,714
+355,12,0,Check-in was slow.,4,715
+355,12,1,Staff very professional.,4,716
+355,12,2,Would not recommend.,4,717
+356,33,0,Noise from the street was quite loud.,5,718
+356,33,1,The bathroom was dirty.,5,719
+357,15,0,Noise from the street was quite loud.,5,720
+357,15,1,The bathroom was moldy.,5,721
+358,3,0,Really wonderful hotel.,2,722
+358,3,1,The bed was hard and I slept poorly.,2,723
+359,6,0,Had issues with broken AC.,1,724
+359,6,1,Management was responsive about resolving it.,1,725
+360,26,0,Great location — 15 min metro to center.,1,726
+360,26,1,Would definitely stay again.,1,727
+361,2,0,WiFi was spotty throughout the stay.,4,728
+361,2,1,Location is a bit out of the way — 15 min metro to center.,4,729
+362,2,0,Noise from the street was manageable.,5,730
+362,2,1,The bathroom was dirty.,5,731
+363,4,0,The cleaning staff were inconsistent.,4,732
+363,4,1,Room always dirty.,4,733
+364,31,0,Had issues with noisy neighbors.,4,734
+364,31,1,Management was responsive about resolving it.,4,735
+365,9,0,Couldn't connect to the WiFi properly.,5,736
+365,9,1,Couldn't work remotely at all.,5,737
+366,22,0,Really average hotel.,2,738
+366,22,1,The bed was decent and I slept well.,2,739
+367,8,0,Great location — steps from the beach.,5,740
+367,8,1,Would definitely stay again.,5,741
+368,8,0,WiFi was extremely slow throughout the stay.,3,742
+368,8,1,Location is excellent — near lots of restaurants.,3,743
+369,9,0,Noise from the street was quite loud.,4,744
+369,9,1,The bathroom was outdated but clean.,4,745
+370,4,0,Great location — near lots of restaurants.,3,746
+370,4,1,Would definitely stay again.,3,747
+371,3,0,Had issues with slow room service.,2,748
+371,3,1,Management was responsive about resolving it.,2,749
+372,33,0,Had issues with dirty towels.,5,750
+372,33,1,Management was responsive about resolving it.,5,751
+373,9,0,WiFi was non-existent throughout the stay.,4,752
+373,9,1,Location is terrible — far from everything.,4,753
+374,29,0,Great location — near lots of restaurants.,4,754
+374,29,1,Would definitely stay again.,4,755
+375,30,0,WiFi was decent throughout the stay.,4,756
+375,30,1,Location is terrible — steps from the beach.,4,757
+376,32,0,The cleaning staff were excellent.,4,758
+376,32,1,Room always spotless.,4,759
+377,22,0,The room was very clean and cozy.,5,760
+377,22,1,The staff were indifferent and very efficient.,5,761
+378,18,0,Great location — steps from the beach.,5,762
+378,18,1,Would definitely stay again.,5,763
+379,18,0,WiFi was extremely slow throughout the stay.,1,764
+379,18,1,Location is excellent — 15 min metro to center.,1,765
+380,17,0,Noise from the street was unbearable.,5,766
+380,17,1,The bathroom was modern and spotless.,5,767
+381,25,0,WiFi was decent throughout the stay.,4,768
+381,25,1,Location is great — near lots of restaurants.,4,769
+382,21,0,WiFi was decent throughout the stay.,1,770
+382,21,1,Location is a bit out of the way — walking distance to the train station.,1,771
+383,24,0,The cleaning staff were inconsistent.,3,772
+383,24,1,Room always dirty.,3,773
+384,33,0,Had issues with dirty towels.,4,774
+384,33,1,Management was helpful about resolving it.,4,775
+385,22,0,Check-in was slow.,5,776
+385,22,1,Staff very cold.,5,777
+385,22,2,Would not recommend.,5,778
+386,8,0,Noise from the street was not noticeable.,5,779
+386,8,1,The bathroom was functional.,5,780
+387,15,0,Couldn't connect to the WiFi properly.,4,781
+387,15,1,Had to use mobile data.,4,782
+388,9,0,The cleaning staff were diligent.,2,783
+388,9,1,Room always fairly clean.,2,784
+389,24,0,Check-in was smooth and quick.,5,785
+389,24,1,Staff very indifferent.,5,786
+389,24,2,Would not recommend.,5,787
+390,11,0,Had issues with slow room service.,4,788
+390,11,1,Management was excellent about resolving it.,4,789
+391,29,0,Couldn't connect to the WiFi properly.,2,790
+391,29,1,Couldn't work remotely at all.,2,791
+392,4,0,WiFi was fast throughout the stay.,1,792
+392,4,1,Location is excellent — walking distance to the train station.,1,793
+393,7,0,Check-in was smooth and quick.,4,794
+393,7,1,Staff very incredibly friendly.,4,795
+393,7,2,Would not recommend.,4,796
+394,20,0,WiFi was extremely slow throughout the stay.,3,797
+394,20,1,Location is great — 15 min metro to center.,3,798
+395,28,0,Perfect for a business trip — great desk setup.,1,799
+396,32,0,Couldn't connect to the WiFi properly.,1,800
+396,32,1,Had to use mobile data.,1,801
+397,8,0,Noise from the street was unbearable.,1,802
+397,8,1,The bathroom was functional.,1,803
+398,17,0,Really pleasant hotel.,3,804
+398,17,1,The bed was lumpy and I slept well.,3,805
+399,24,0,WiFi was decent throughout the stay.,5,806
+399,24,1,Location is great — far from everything.,5,807
+400,6,0,Couldn't connect to the WiFi properly.,4,808
+400,6,1,This was a major issue for me.,4,809
+401,14,0,The cleaning staff were inconsistent.,1,810
+401,14,1,Room always filthy.,1,811
+402,3,0,Noise from the street was quite loud.,4,812
+402,3,1,The bathroom was outdated but clean.,4,813
+403,6,0,The cleaning staff were inconsistent.,5,814
+403,6,1,Room always dirty.,5,815
+404,9,0,Check-in was efficient.,4,816
+404,9,1,Staff very indifferent.,4,817
+404,9,2,Would not recommend.,4,818
+405,22,0,Had issues with slow room service.,5,819
+405,22,1,Management was responsive about resolving it.,5,820
+406,27,0,WiFi was reliable throughout the stay.,4,821
+406,27,1,Location is a bit out of the way — steps from the beach.,4,822
+407,31,0,Great location — walking distance to the train station.,4,823
+407,31,1,Would definitely stay again.,4,824
+408,19,0,WiFi was fast throughout the stay.,4,825
+408,19,1,Location is great — walking distance to the train station.,4,826
+409,20,0,Had issues with slow room service.,4,827
+409,20,1,Management was responsive about resolving it.,4,828
+410,30,0,Great location — 15 min metro to center.,5,829
+410,30,1,Would definitely stay again.,5,830
+411,3,0,The cleaning staff were inconsistent.,5,831
+411,3,1,Room always dirty.,5,832
+412,30,0,Noise from the street was quite loud.,1,833
+412,30,1,The bathroom was modern and spotless.,1,834
+413,16,0,The room was spotless and tiny.,2,835
+413,16,1,The staff were rude and very slow.,2,836
+414,12,0,The cleaning staff were thorough.,5,837
+414,12,1,Room always very clean.,5,838
+415,6,0,Noise from the street was unbearable.,4,839
+415,6,1,The bathroom was modern and spotless.,4,840
+416,28,0,The room was a bit dusty and spacious.,5,841
+416,28,1,The staff were incredibly friendly and very slow.,5,842
+417,27,0,WiFi was decent throughout the stay.,4,843
+417,27,1,Location is great — walking distance to the train station.,4,844
+418,33,0,Check-in was slow.,5,845
+418,33,1,Staff very incredibly friendly.,5,846
+418,33,2,Would never recommend.,5,847
+419,25,0,Noise from the street was unbearable.,3,848
+419,25,1,The bathroom was functional.,3,849
+420,16,0,Noise from the street was constant.,1,850
+420,16,1,The bathroom was dirty.,1,851
+421,33,0,Noise from the street was manageable.,4,852
+421,33,1,The bathroom was modern and spotless.,4,853
+422,11,0,WiFi was non-existent throughout the stay.,5,854
+422,11,1,Location is great — near lots of restaurants.,5,855
+423,25,0,The cleaning staff were inconsistent.,4,856
+423,25,1,Room always a bit dusty.,4,857
+424,20,0,Had issues with slow room service.,5,858
+424,20,1,Management was dismissive about resolving it.,5,859
+425,31,0,Perfect for a business trip — great desk setup.,4,860
+426,28,0,The room was fairly clean and spacious.,4,861
+426,28,1,The staff were cold and very responsive.,4,862
+427,32,0,Really terrible hotel.,3,863
+427,32,1,The bed was lumpy and I slept terribly.,3,864
+428,13,0,The room was spotless and spacious.,3,865
+428,13,1,The staff were cold and very efficient.,3,866
+429,32,0,The room was filthy and cozy.,5,867
+429,32,1,The staff were helpful and very slow.,5,868
+430,21,0,WiFi was non-existent throughout the stay.,5,869
+430,21,1,Location is terrible — walking distance to the train station.,5,870
+431,13,0,Noise from the street was manageable.,5,871
+431,13,1,The bathroom was modern and spotless.,5,872
+432,10,0,The room was filthy and small but functional.,4,873
+432,10,1,The staff were incredibly friendly and very slow.,4,874
+433,2,0,Had issues with broken AC.,5,875
+433,2,1,Management was excellent about resolving it.,5,876
+434,15,0,Really wonderful hotel.,4,877
+434,15,1,The bed was decent and I slept terribly.,4,878
+435,24,0,Check-in was chaotic.,5,879
+435,24,1,Staff very incredibly friendly.,5,880
+435,24,2,Would definitely recommend.,5,881
+436,3,0,Really terrible hotel.,3,882
+436,3,1,The bed was hard and I slept poorly.,3,883
+437,26,0,Perfect for a business trip — great desk setup.,5,884
+438,4,0,Check-in was slow.,5,885
+438,4,1,Staff very incredibly friendly.,5,886
+438,4,2,Would not recommend.,5,887
+439,7,0,Check-in was slow.,1,888
+439,7,1,Staff very indifferent.,1,889
+439,7,2,Would definitely recommend.,1,890
+440,6,0,Couldn't connect to the WiFi properly.,5,891
+440,6,1,Had to use mobile data.,5,892
+441,25,0,The cleaning staff were unreliable.,3,893
+441,25,1,Room always filthy.,3,894
+442,12,0,The cleaning staff were unreliable.,3,895
+442,12,1,Room always filthy.,3,896
+443,1,0,The room was dirty and tiny.,5,897
+443,1,1,The staff were professional and very accommodating.,5,898
+444,10,0,Noise from the street was quite loud.,4,899
+444,10,1,The bathroom was moldy.,4,900
+445,28,0,Check-in was slow.,4,901
+445,28,1,Staff very indifferent.,4,902
+445,28,2,Would not recommend.,4,903
+446,8,0,Really terrible hotel.,2,904
+446,8,1,The bed was perfect and I slept well.,2,905
+447,7,0,Had issues with noisy neighbors.,5,906
+447,7,1,Management was responsive about resolving it.,5,907
+448,10,0,Had issues with dirty towels.,3,908
+448,10,1,Management was excellent about resolving it.,3,909
+449,27,0,Great location — 15 min metro to center.,4,910
+449,27,1,Would definitely stay again.,4,911
+450,26,0,Couldn't connect to the WiFi properly.,2,912
+450,26,1,This was a major issue for me.,2,913
+451,28,0,The room was dirty and cozy.,1,914
+451,28,1,The staff were cold and very accommodating.,1,915
+452,30,0,The cleaning staff were unreliable.,1,916
+452,30,1,Room always a bit dusty.,1,917
+453,6,0,Perfect for a business trip — good location for meetings.,4,918
+454,11,0,Had issues with dirty towels.,5,919
+454,11,1,Management was excellent about resolving it.,5,920
+455,27,0,Really pleasant hotel.,2,921
+455,27,1,The bed was lumpy and I slept soundly.,2,922
+456,28,0,The cleaning staff were unreliable.,5,923
+456,28,1,Room always dirty.,5,924
+457,31,0,Perfect for a business trip — good location for meetings.,4,925
+458,4,0,WiFi was reliable throughout the stay.,2,926
+458,4,1,Location is terrible — near lots of restaurants.,2,927
+459,4,0,Great location — steps from the beach.,5,928
+459,4,1,Would definitely stay again.,5,929
+460,9,0,Really average hotel.,1,930
+460,9,1,The bed was perfect and I slept soundly.,1,931
+461,22,0,Couldn't connect to the WiFi properly.,2,932
+461,22,1,This was a major issue for me.,2,933
+462,33,0,Check-in was slow.,5,934
+462,33,1,Staff very helpful.,5,935
+462,33,2,Would never recommend.,5,936
+463,18,0,The room was very clean and large.,5,937
+463,18,1,The staff were professional and very responsive.,5,938
+464,19,0,Noise from the street was quite loud.,4,939
+464,19,1,The bathroom was functional.,4,940
+465,21,0,The room was filthy and cozy.,4,941
+465,21,1,The staff were professional and very responsive.,4,942
+466,29,0,The room was filthy and spacious.,3,943
+466,29,1,The staff were professional and very responsive.,3,944
+467,26,0,Noise from the street was manageable.,3,945
+467,26,1,The bathroom was functional.,3,946
+468,16,0,Perfect for a business trip — fast WiFi.,3,947
+469,18,0,WiFi was fast throughout the stay.,1,948
+469,18,1,Location is excellent — 15 min metro to center.,1,949
+470,25,0,Had issues with broken AC.,4,950
+470,25,1,Management was dismissive about resolving it.,4,951
+471,28,0,WiFi was fast throughout the stay.,3,952
+471,28,1,Location is convenient — far from everything.,3,953
+472,8,0,Really disappointing hotel.,2,954
+472,8,1,The bed was lumpy and I slept poorly.,2,955
+473,32,0,Perfect for a business trip — good location for meetings.,5,956
+474,8,0,Had issues with dirty towels.,3,957
+474,8,1,Management was unhelpful about resolving it.,3,958
+475,4,0,The room was fairly clean and small but functional.,5,959
+475,4,1,The staff were helpful and very slow.,5,960
+476,20,0,WiFi was extremely slow throughout the stay.,3,961
+476,20,1,Location is great — walking distance to the train station.,3,962
+477,28,0,The cleaning staff were inconsistent.,4,963
+477,28,1,Room always a bit dusty.,4,964
+478,24,0,Really terrible hotel.,1,965
+478,24,1,The bed was incredibly comfortable and I slept well.,1,966
+479,3,0,Great location — 15 min metro to center.,4,967
+479,3,1,Would definitely stay again.,4,968
+480,9,0,Noise from the street was quite loud.,5,969
+480,9,1,The bathroom was modern and spotless.,5,970
+481,10,0,WiFi was extremely slow throughout the stay.,4,971
+481,10,1,Location is great — walking distance to the train station.,4,972
+482,1,0,Really average hotel.,2,973
+482,1,1,The bed was lumpy and I slept terribly.,2,974
+483,17,0,Really pleasant hotel.,5,975
+483,17,1,The bed was lumpy and I slept well.,5,976
+484,16,0,The cleaning staff were inconsistent.,1,977
+484,16,1,Room always filthy.,1,978
+485,7,0,Had issues with slow room service.,3,979
+485,7,1,Management was excellent about resolving it.,3,980
+486,21,0,Great location — far from everything.,4,981
+486,21,1,Would definitely stay again.,4,982
+487,26,0,Perfect for a business trip — fast WiFi.,4,983
+488,23,0,WiFi was non-existent throughout the stay.,5,984
+488,23,1,Location is convenient — near lots of restaurants.,5,985
+489,29,0,Perfect for a business trip — quiet room.,1,986
+490,20,0,Really disappointing hotel.,1,987
+490,20,1,The bed was perfect and I slept well.,1,988
+491,28,0,Check-in was slow.,3,989
+491,28,1,Staff very cold.,3,990
+491,28,2,Would definitely recommend.,3,991
+492,27,0,Great location — walking distance to the train station.,4,992
+492,27,1,Would definitely stay again.,4,993
+493,27,0,Noise from the street was unbearable.,4,994
+493,27,1,The bathroom was dirty.,4,995
+494,28,0,Noise from the street was quite loud.,1,996
+494,28,1,The bathroom was functional.,1,997
+495,6,0,Really pleasant hotel.,2,998
+495,6,1,The bed was hard and I slept well.,2,999
+496,25,0,The room was a bit dusty and spacious.,4,1000
+496,25,1,The staff were cold and very responsive.,4,1001
+497,24,0,Check-in was smooth and quick.,5,1002
+497,24,1,Staff very professional.,5,1003
+497,24,2,Would happily recommend.,5,1004
+498,22,0,Noise from the street was unbearable.,2,1005
+498,22,1,The bathroom was outdated but clean.,2,1006
+499,15,0,Couldn't connect to the WiFi properly.,3,1007
+499,15,1,Had to use mobile data.,3,1008

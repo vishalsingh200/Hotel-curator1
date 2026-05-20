@@ -1,0 +1,21 @@
+{
+  "n_reviews": 500,
+  "avg_words": 11.5,
+  "median_words": 11.0,
+  "p10_words": 9.0,
+  "p90_words": 15.0,
+  "avg_chars": 70.1,
+  "min_words": 8,
+  "max_words": 21,
+  "rating_distribution": {
+    "1": 62,
+    "2": 57,
+    "3": 68,
+    "4": 129,
+    "5": 184
+  },
+  "avg_rating": 3.63,
+  "n_hotels": 33,
+  "avg_reviews_per_hotel": 15.2,
+  "median_reviews_per_hotel": 14.0
+}
